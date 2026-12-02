@@ -1,2 +1,2 @@
-# PyPr_9
+# PyPr_10
 Обучение Skypro
