@@ -1,7 +1,7 @@
 [project]
-name = "paythonproject-10"
+name = "project_1_bank_analyzer"
 version = "0.1.0"
-description = "Практика по logging (Skypro)"
+description = "Приложение для анализа банковских операций"
 authors = [
     {name = "Viktor Getjmanov", email = "palada1973@gmail.com"}
 ]
@@ -9,6 +9,8 @@ requires-python = "^3.13"
 dependencies = [
     "python-dotenv (>=1.0.1,<2.0.0)",
     "requests (>=2.34.2,<3.0.0)",
+    "pandas (>=3.1.2,<4.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
 ]
 
 [build-system]
